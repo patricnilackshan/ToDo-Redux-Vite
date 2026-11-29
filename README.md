@@ -41,8 +41,8 @@ A personal learning project that applies Redux Toolkit to a simple to-do applica
 
 ### Installation & Run
 ```bash
-git clone https://github.com/patricnilackshan/ToDo-Redux-Vite.git
-cd ToDo-Redux-Vite
+git clone https://github.com/patricnilackshan/todo-redux-vite.git
+cd todo-redux-vite
 npm install
 npm run dev        # start the Vite dev server
 npm run build      # production build to dist/
@@ -53,7 +53,7 @@ npm run lint       # run ESLint
 ## Project Structure
 
 ```
-ToDo-Redux-Vite/
+todo-redux-vite/
 ├── index.html
 ├── src/
 │   ├── app/store.js                 # Redux store configuration
